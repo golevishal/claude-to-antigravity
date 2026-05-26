@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-to-antigravity"
+version = "1.0.0"
+description = "A CLI tool to convert Claude skills, project prompts, and MCP servers into Google Antigravity format"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Google Antigravity Team", email = "antigravity-dev@google.com"}
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+keywords = ["antigravity", "claude", "mcp", "model-context-protocol", "agent", "skills", "plugins"]
+dependencies = [
+    "click>=8.0.0",
+    "pydantic>=2.0.0",
+    "gitpython>=3.1.0",
+    "google-genai>=0.1.0",
+    "requests>=2.25.0",
+    "rich>=12.0.0",
+    "openai>=1.0.0",
+    "anthropic>=0.16.0",
+]
+
+[project.scripts]
+claude-to-antigravity = "claude_to_antigravity.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/google-antigravity/claude-to-antigravity"
+Repository = "https://github.com/google-antigravity/claude-to-antigravity.git"
+Issues = "https://github.com/google-antigravity/claude-to-antigravity/issues"
